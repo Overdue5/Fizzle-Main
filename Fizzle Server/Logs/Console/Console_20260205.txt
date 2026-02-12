@@ -1,0 +1,183 @@
+2026-02-05 20:58:33.074 -05:00 [INF] RunUO - [www.runuo.com] Version 0.0, Build 0.0
+2026-02-05 20:58:33.163 -05:00 [INF] Core: Running on .NET Framework Version 4.0.30319
+2026-02-05 20:58:33.163 -05:00 [INF] Core: Optimizing for 12 64-bit processors
+2026-02-05 20:58:33.277 -05:00 [INF] Scripts: Verifying...
+2026-02-05 20:58:33.506 -05:00 [WRN] Server.Items.TreasureLevel1
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-05 20:58:33.506 -05:00 [WRN] Server.Items.TreasureLevel2
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-05 20:58:33.506 -05:00 [WRN] Server.Items.TreasureLevel3
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-05 20:58:33.510 -05:00 [WRN] Server.Items.TreasureLevel4
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-05 20:58:33.515 -05:00 [INF] Finished (3830 items, 639 mobiles, 0 customs) (0.24 seconds)
+2026-02-05 20:58:33.632 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map0.mul
+2026-02-05 20:58:33.643 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx0.mul
+2026-02-05 20:58:33.649 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics0.mul
+2026-02-05 20:58:34.029 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map1.mul
+2026-02-05 20:58:34.037 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx1.mul
+2026-02-05 20:58:34.041 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics1.mul
+2026-02-05 20:58:34.077 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map2.mul
+2026-02-05 20:58:34.087 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx2.mul
+2026-02-05 20:58:34.093 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics2.mul
+2026-02-05 20:58:34.101 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map3.mul
+2026-02-05 20:58:34.107 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx3.mul
+2026-02-05 20:58:34.109 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics3.mul
+2026-02-05 20:58:34.118 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map4.mul
+2026-02-05 20:58:34.123 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx4.mul
+2026-02-05 20:58:34.127 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics4.mul
+2026-02-05 20:58:34.137 -05:00 [INF] done
+2026-02-05 20:58:35.550 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\tiledata.mul
+2026-02-05 20:58:35.993 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\multi.idx
+2026-02-05 20:58:35.993 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\multi.mul
+2026-02-05 20:58:36.009 -05:00 [INF] Ultima Online directory:
+2026-02-05 20:58:36.026 -05:00 [INF] Loading Jailings
+2026-02-05 20:58:36.034 -05:00 [INF] 0 Jailings Loaded:0
+2026-02-05 20:58:36.092 -05:00 [INF] done (146742 items, 39182 mobiles) (1.95 seconds)
+2026-02-05 20:58:36.097 -05:00 [INF] [GlobalChat] Deluxe: Britannia is available again
+2026-02-05 20:58:36.197 -05:00 [INF] 
+UO Architect Server for RunUO 2.0  is listening on port 2594
+2026-02-05 20:58:36.313 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\client.exe
+2026-02-05 20:58:36.321 -05:00 [INF] Restricting client version to 7.0.20.0. Action to be taken: Ignore
+2026-02-05 20:58:36.338 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\cliloc.enu
+2026-02-05 20:58:36.695 -05:00 [INF] Reports: Stats: Loading...
+2026-02-05 20:58:36.928 -05:00 [INF] done
+2026-02-05 20:58:36.937 -05:00 [INF] Reports: Staff: Loading...
+2026-02-05 20:58:36.937 -05:00 [INF] done
+2026-02-05 20:58:36.991 -05:00 [INF] Listening: 169.254.38.210:2593
+2026-02-05 20:58:36.991 -05:00 [INF] Listening: 169.254.212.87:2593
+2026-02-05 20:58:36.991 -05:00 [INF] Listening: 169.254.225.152:2593
+2026-02-05 20:58:36.991 -05:00 [INF] Listening: 192.168.1.243:2593
+2026-02-05 20:58:36.991 -05:00 [INF] Listening: 169.254.86.184:2593
+2026-02-05 20:58:36.991 -05:00 [INF] Listening: 127.0.0.1:2593
+2026-02-05 20:58:36.991 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map5.mul
+2026-02-05 20:58:37.000 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx5.mul
+2026-02-05 20:58:37.008 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics5.mul
+2026-02-05 20:58:37.012 -05:00 [INF] CC initialized...
+2026-02-05 20:58:37.020 -05:00 [INF] HTTP Server started on http://localhost:2595/
+2026-02-05 20:58:37.053 -05:00 [INF] Caching 0 Player Vendors
+2026-02-05 20:58:37.080 -05:00 [WRN] Warning: Data/Binary/Bounds.bin does not exist
+2026-02-05 20:58:37.122 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-05 20:58:37.122 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-05 20:58:37.621 -05:00 [WRN] Discord exceptin:
+2026-02-05 20:58:45.352 -05:00 [INF]  
+2026-02-05 20:58:45.352 -05:00 [INF] Commands:
+2026-02-05 20:58:45.352 -05:00 [INF] shutdown nosave - Shuts down the server without saving.
+2026-02-05 20:58:45.352 -05:00 [INF] restart nosave  - Restarts the server without saving.
+2026-02-05 20:58:45.352 -05:00 [INF] online          - Shows a list of every person online:
+2026-02-05 20:58:45.352 -05:00 [INF] save            - Performs a forced save.
+2026-02-05 20:58:45.352 -05:00 [INF]                       Account, Char Name, IP.
+2026-02-05 20:58:45.352 -05:00 [INF] bc <message>    - Type this command and your message after it. It will then be
+2026-02-05 20:58:45.352 -05:00 [INF]                       sent to all players.
+2026-02-05 20:58:45.352 -05:00 [INF] sc <message>    - Type this command and your message after it.It will then be 
+2026-02-05 20:58:45.352 -05:00 [INF]                       sent to all staff.
+2026-02-05 20:58:45.352 -05:00 [INF] pages           - Shows all the pages in the page queue,you type the page
+2026-02-05 20:58:45.352 -05:00 [INF]                       number ,then you type your response to the player.
+2026-02-05 20:58:45.352 -05:00 [INF] ban <playername>- Kicks and bans the users account.
+2026-02-05 20:58:45.352 -05:00 [INF] kick <playername>- Kicks the user.
+2026-02-05 20:58:45.352 -05:00 [INF] list or help    - Shows this list.
+2026-02-05 20:58:45.352 -05:00 [INF]  
+2026-02-05 20:58:47.430 -05:00 [INF] Client: 127.0.0.1: Connected. [1 Online]
+2026-02-05 20:58:47.503 -05:00 [INF] Login: 127.0.0.1: Valid credentials for 'gavin'
+2026-02-05 20:58:47.507 -05:00 [INF] Deluxe:127.0.0.1:2593
+2026-02-05 20:58:47.889 -05:00 [INF] Client: 127.0.0.1: Connected. [2 Online]
+2026-02-05 20:58:47.889 -05:00 [INF] Disconnected. [1 Online] [Gavin]
+2026-02-05 20:58:47.962 -05:00 [INF] Login: 127.0.0.1: Account 'gavin' at character list
+2026-02-05 20:58:49.331 -05:00 [INF] The Jail timer load process has finished
+2026-02-05 20:59:38.762 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-05 20:59:38.762 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-05 20:59:38.980 -05:00 [WRN] Discord exceptin:
+2026-02-05 20:59:52.595 -05:00 [INF] Exiting...
+2026-02-05 20:59:52.596 -05:00 [INF] done
+2026-02-05 21:14:47.250 -05:00 [INF] RunUO - [www.runuo.com] Version 0.0, Build 0.0
+2026-02-05 21:14:47.276 -05:00 [INF] Core: Running on .NET Framework Version 4.0.30319
+2026-02-05 21:14:47.276 -05:00 [INF] Core: Optimizing for 12 64-bit processors
+2026-02-05 21:14:47.352 -05:00 [INF] Scripts: Verifying...
+2026-02-05 21:14:47.552 -05:00 [WRN] Server.Items.TreasureLevel1
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-05 21:14:47.552 -05:00 [WRN] Server.Items.TreasureLevel2
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-05 21:14:47.552 -05:00 [WRN] Server.Items.TreasureLevel3
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-05 21:14:47.552 -05:00 [WRN] Server.Items.TreasureLevel4
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-05 21:14:47.560 -05:00 [INF] Finished (3831 items, 639 mobiles, 0 customs) (0.21 seconds)
+2026-02-05 21:14:47.652 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map0.mul
+2026-02-05 21:14:47.652 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx0.mul
+2026-02-05 21:14:47.652 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics0.mul
+2026-02-05 21:14:48.015 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map1.mul
+2026-02-05 21:14:48.015 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx1.mul
+2026-02-05 21:14:48.015 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics1.mul
+2026-02-05 21:14:48.051 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map2.mul
+2026-02-05 21:14:48.051 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx2.mul
+2026-02-05 21:14:48.051 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics2.mul
+2026-02-05 21:14:48.056 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map3.mul
+2026-02-05 21:14:48.056 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx3.mul
+2026-02-05 21:14:48.056 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics3.mul
+2026-02-05 21:14:48.056 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map4.mul
+2026-02-05 21:14:48.056 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx4.mul
+2026-02-05 21:14:48.056 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics4.mul
+2026-02-05 21:14:48.060 -05:00 [INF] done
+2026-02-05 21:14:48.254 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\tiledata.mul
+2026-02-05 21:14:49.673 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\multi.idx
+2026-02-05 21:14:49.673 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\multi.mul
+2026-02-05 21:14:49.673 -05:00 [INF] Ultima Online directory:
+2026-02-05 21:14:49.686 -05:00 [INF] Loading Jailings
+2026-02-05 21:14:49.690 -05:00 [INF] 0 Jailings Loaded:0
+2026-02-05 21:14:49.737 -05:00 [INF] done (146743 items, 39182 mobiles) (1.67 seconds)
+2026-02-05 21:14:49.741 -05:00 [INF] [GlobalChat] Deluxe: Britannia is available again
+2026-02-05 21:14:49.836 -05:00 [INF] 
+UO Architect Server for RunUO 2.0  is listening on port 2594
+2026-02-05 21:14:49.906 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\client.exe
+2026-02-05 21:14:49.906 -05:00 [INF] Restricting client version to 7.0.20.0. Action to be taken: Ignore
+2026-02-05 21:14:49.910 -05:00 [WRN] Config: Warning, using default value for Discord.WebhookUrl
+2026-02-05 21:14:49.920 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\cliloc.enu
+2026-02-05 21:14:50.146 -05:00 [INF] Reports: Stats: Loading...
+2026-02-05 21:14:50.210 -05:00 [INF] done
+2026-02-05 21:14:50.210 -05:00 [INF] Reports: Staff: Loading...
+2026-02-05 21:14:50.210 -05:00 [INF] done
+2026-02-05 21:14:50.262 -05:00 [INF] Listening: 169.254.38.210:2593
+2026-02-05 21:14:50.262 -05:00 [INF] Listening: 169.254.212.87:2593
+2026-02-05 21:14:50.262 -05:00 [INF] Listening: 169.254.225.152:2593
+2026-02-05 21:14:50.262 -05:00 [INF] Listening: 192.168.1.243:2593
+2026-02-05 21:14:50.262 -05:00 [INF] Listening: 169.254.86.184:2593
+2026-02-05 21:14:50.262 -05:00 [INF] Listening: 127.0.0.1:2593
+2026-02-05 21:14:50.262 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map5.mul
+2026-02-05 21:14:50.262 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx5.mul
+2026-02-05 21:14:50.262 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics5.mul
+2026-02-05 21:14:50.262 -05:00 [INF] CC initialized...
+2026-02-05 21:14:50.281 -05:00 [INF] HTTP Server started on http://localhost:2595/
+2026-02-05 21:14:50.283 -05:00 [INF] Caching 0 Player Vendors
+2026-02-05 21:14:50.312 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-05 21:14:50.312 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-05 21:14:50.439 -05:00 [WRN] Warning: Data/Binary/Bounds.bin does not exist
+2026-02-05 21:14:50.656 -05:00 [WRN] Discord exceptin:
+2026-02-05 21:14:52.806 -05:00 [INF] Cleanup: Detected 1 inaccessible items, removing..
+2026-02-05 21:15:07.381 -05:00 [INF] Client: 127.0.0.1: Connected. [1 Online]
+2026-02-05 21:15:07.455 -05:00 [INF] Login: 127.0.0.1: Valid credentials for 'gavin'
+2026-02-05 21:15:07.457 -05:00 [INF] Deluxe Debug:127.0.0.1:2593
+2026-02-05 21:15:07.680 -05:00 [INF] Client: 127.0.0.1: Connected. [2 Online]
+2026-02-05 21:15:07.680 -05:00 [INF] Disconnected. [1 Online] [Gavin]
+2026-02-05 21:15:07.755 -05:00 [INF] Login: 127.0.0.1: Account 'gavin' at character list
+2026-02-05 21:15:09.085 -05:00 [INF] The Jail timer load process has finished
+2026-02-05 21:15:52.017 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-05 21:15:52.017 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-05 21:15:52.222 -05:00 [WRN] Discord exceptin:
+2026-02-05 21:16:45.347 -05:00 [INF] Exiting...
+2026-02-05 21:16:45.348 -05:00 [INF] done

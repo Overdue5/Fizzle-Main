@@ -1,0 +1,586 @@
+2026-02-06 00:35:51.038 -05:00 [INF] RunUO - [www.runuo.com] Version 0.0, Build 0.0
+2026-02-06 00:35:51.067 -05:00 [INF] Core: Running on .NET Framework Version 4.0.30319
+2026-02-06 00:35:51.067 -05:00 [INF] Core: Optimizing for 12 64-bit processors
+2026-02-06 00:35:51.153 -05:00 [INF] Scripts: Verifying...
+2026-02-06 00:35:51.408 -05:00 [WRN] Server.Items.TreasureLevel1
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-06 00:35:51.408 -05:00 [WRN] Server.Items.TreasureLevel2
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-06 00:35:51.408 -05:00 [WRN] Server.Items.TreasureLevel3
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-06 00:35:51.409 -05:00 [WRN] Server.Items.TreasureLevel4
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-06 00:35:51.420 -05:00 [INF] Finished (3832 items, 644 mobiles, 0 customs) (0.27 seconds)
+2026-02-06 00:35:51.534 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map0.mul
+2026-02-06 00:35:51.542 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx0.mul
+2026-02-06 00:35:51.549 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics0.mul
+2026-02-06 00:35:51.924 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map1.mul
+2026-02-06 00:35:51.932 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx1.mul
+2026-02-06 00:35:51.938 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics1.mul
+2026-02-06 00:35:51.973 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map2.mul
+2026-02-06 00:35:51.980 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx2.mul
+2026-02-06 00:35:51.986 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics2.mul
+2026-02-06 00:35:51.993 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map3.mul
+2026-02-06 00:35:51.999 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx3.mul
+2026-02-06 00:35:52.004 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics3.mul
+2026-02-06 00:35:52.010 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map4.mul
+2026-02-06 00:35:52.016 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx4.mul
+2026-02-06 00:35:52.021 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics4.mul
+2026-02-06 00:35:52.027 -05:00 [INF] done
+2026-02-06 00:35:53.135 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\tiledata.mul
+2026-02-06 00:35:53.461 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\multi.idx
+2026-02-06 00:35:53.461 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\multi.mul
+2026-02-06 00:35:53.474 -05:00 [INF] Ultima Online directory:
+2026-02-06 00:35:53.489 -05:00 [INF] Loading Jailings
+2026-02-06 00:35:53.492 -05:00 [INF] 0 Jailings Loaded:0
+2026-02-06 00:35:53.528 -05:00 [INF] done (146742 items, 39182 mobiles) (1.49 seconds)
+2026-02-06 00:35:53.558 -05:00 [INF] [Announcement] Deluxe: Britannia is available again
+2026-02-06 00:35:53.641 -05:00 [INF] 
+UO Architect Server for RunUO 2.0  is listening on port 2594
+2026-02-06 00:35:53.747 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\client.exe
+2026-02-06 00:35:53.757 -05:00 [INF] Restricting client version to 7.0.20.0. Action to be taken: Ignore
+2026-02-06 00:35:53.776 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\cliloc.enu
+2026-02-06 00:35:53.975 -05:00 [INF] Reports: Stats: Loading...
+2026-02-06 00:35:54.024 -05:00 [INF] done
+2026-02-06 00:35:54.025 -05:00 [INF] Reports: Staff: Loading...
+2026-02-06 00:35:54.026 -05:00 [INF] done
+2026-02-06 00:35:54.072 -05:00 [INF] Listening: 169.254.212.87:2593
+2026-02-06 00:35:54.073 -05:00 [INF] Listening: 169.254.225.152:2593
+2026-02-06 00:35:54.073 -05:00 [INF] Listening: 192.168.1.243:2593
+2026-02-06 00:35:54.073 -05:00 [INF] Listening: 169.254.86.184:2593
+2026-02-06 00:35:54.073 -05:00 [INF] Listening: 127.0.0.1:2593
+2026-02-06 00:35:54.074 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map5.mul
+2026-02-06 00:35:54.081 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx5.mul
+2026-02-06 00:35:54.086 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics5.mul
+2026-02-06 00:35:54.091 -05:00 [INF] CC initialized...
+2026-02-06 00:35:54.099 -05:00 [INF] HTTP Server started on http://localhost:2595/
+2026-02-06 00:35:54.132 -05:00 [INF] Caching 0 Player Vendors
+2026-02-06 00:35:54.149 -05:00 [WRN] Warning: Data/Binary/Bounds.bin does not exist
+2026-02-06 00:35:59.725 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:35:59.725 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:36:00.028 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:36:02.862 -05:00 [INF] Client: 127.0.0.1: Connected. [1 Online]
+2026-02-06 00:36:02.894 -05:00 [INF] Login: 127.0.0.1: Valid credentials for 'gavin'
+2026-02-06 00:36:02.898 -05:00 [INF] Deluxe:127.0.0.1:2593
+2026-02-06 00:36:03.132 -05:00 [INF] Client: 127.0.0.1: Connected. [2 Online]
+2026-02-06 00:36:03.135 -05:00 [INF] Login: 127.0.0.1: Account 'gavin' at character list
+2026-02-06 00:36:03.138 -05:00 [INF] Disconnected. [1 Online] [Gavin]
+2026-02-06 00:36:04.436 -05:00 [INF] The Jail timer load process has finished
+2026-02-06 00:37:00.973 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:37:00.973 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:37:01.113 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:38:06.188 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:38:06.188 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:38:06.351 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:39:06.216 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:39:06.216 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:39:06.355 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:40:07.042 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:40:07.042 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:40:07.196 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:41:11.843 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:41:11.843 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:41:12.003 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:42:12.022 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:42:12.022 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:42:12.250 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:43:12.640 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:43:12.640 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:43:12.785 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:44:13.315 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:44:13.315 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:44:13.476 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:45:13.799 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:45:13.799 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:45:13.946 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:46:14.540 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:46:14.540 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:46:14.741 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:47:19.806 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:47:19.806 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:47:19.954 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:48:24.835 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:48:24.835 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:48:25.008 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:49:25.550 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:49:25.550 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:49:25.711 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:50:25.802 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:50:25.802 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:50:25.969 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:51:26.152 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:51:26.152 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:51:26.276 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:52:27.118 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:52:27.118 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:52:27.340 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:53:27.528 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:53:27.528 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:53:27.681 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:54:32.619 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:54:32.619 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:54:32.823 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:55:37.784 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:55:37.784 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:55:37.917 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:56:40.690 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:56:40.690 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:56:40.876 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:57:43.048 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:57:43.048 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:57:43.213 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:58:45.957 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:58:45.957 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:58:46.110 -05:00 [WRN] Discord exceptin:
+2026-02-06 00:59:49.411 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 00:59:49.411 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 00:59:49.596 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:00:24.403 -05:00 [INF] Reports: Stats: Save started
+2026-02-06 01:00:24.416 -05:00 [INF] Reports: Stats: Save complete
+2026-02-06 01:00:24.418 -05:00 [INF] Reports: Staff: Save started
+2026-02-06 01:00:24.419 -05:00 [INF] Reports: Staff: Save complete
+2026-02-06 01:00:24.425 -05:00 [INF] Reports: Stats: Render started
+2026-02-06 01:00:24.745 -05:00 [INF] Reports: Stats: Render complete
+2026-02-06 01:00:24.750 -05:00 [INF] Reports: Staff: Render started
+2026-02-06 01:00:24.958 -05:00 [INF] Reports: Staff: Render complete
+2026-02-06 01:00:51.311 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:00:51.311 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:00:51.483 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:01:52.787 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:01:52.788 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:01:52.939 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:02:54.413 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:02:54.413 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:02:54.607 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:03:56.069 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:03:56.069 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:03:56.191 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:04:57.767 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:04:57.767 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:04:57.925 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:05:59.839 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:05:59.839 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:05:59.907 -05:00 [INF] Core: Using dual save strategy
+2026-02-06 01:05:59.995 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:06:00.009 -05:00 [INF] Closing Save Files. 
+2026-02-06 01:06:00.014 -05:00 [INF] Saving Jailings
+2026-02-06 01:06:00.017 -05:00 [INF] Jailings Saved
+2026-02-06 01:06:00.030 -05:00 [INF] Caching 0 Player Vendors
+2026-02-06 01:06:00.033 -05:00 [INF] [WorldChat] No any avatars in Britannia
+2026-02-06 01:06:00.034 -05:00 [INF] Save done in 0.13 seconds.
+2026-02-06 01:07:01.345 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:07:01.345 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:07:01.521 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:08:02.536 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:08:02.536 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:08:02.690 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:09:04.274 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:09:04.274 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:09:04.439 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:10:05.934 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:10:05.934 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:10:06.088 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:11:07.516 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:11:07.516 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:11:07.701 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:12:09.184 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:12:09.184 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:12:09.332 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:13:10.789 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:13:10.789 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:13:10.928 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:14:12.309 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:14:12.309 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:14:12.444 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:15:13.930 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:15:13.930 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:15:14.153 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:16:15.256 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:16:15.256 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:16:15.437 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:17:16.487 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:17:16.487 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:17:16.648 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:18:18.722 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:18:18.722 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:18:18.851 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:19:20.151 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:19:20.151 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:19:20.294 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:20:21.312 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:20:21.312 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:20:21.447 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:21:23.146 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:21:23.146 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:21:23.333 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:22:26.795 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:22:26.795 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:22:26.944 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:23:27.433 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:23:27.433 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:23:27.609 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:24:28.474 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:24:28.474 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:24:28.645 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:25:30.808 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:25:30.808 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:25:30.984 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:26:31.900 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:26:31.900 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:26:32.056 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:27:34.313 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:27:34.313 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:27:34.489 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:28:35.401 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:28:35.401 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:28:35.547 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:29:38.589 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:29:38.589 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:29:38.747 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:30:41.114 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:30:41.114 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:30:41.236 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:30:46.666 -05:00 [INF] Exiting...
+2026-02-06 01:30:46.667 -05:00 [INF] done
+2026-02-06 01:30:46.668 -05:00 [ERR] Error in HttpServer: Object reference not set to an instance of an object.
+2026-02-06 01:30:56.390 -05:00 [INF] RunUO - [www.runuo.com] Version 0.0, Build 0.0
+2026-02-06 01:30:56.416 -05:00 [INF] Core: Running on .NET Framework Version 4.0.30319
+2026-02-06 01:30:56.417 -05:00 [INF] Core: Optimizing for 12 64-bit processors
+2026-02-06 01:30:56.509 -05:00 [INF] Scripts: Verifying...
+2026-02-06 01:30:56.722 -05:00 [WRN] Server.Items.TreasureLevel1
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-06 01:30:56.722 -05:00 [WRN] Server.Items.TreasureLevel2
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-06 01:30:56.722 -05:00 [WRN] Server.Items.TreasureLevel3
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-06 01:30:56.722 -05:00 [WRN] Server.Items.TreasureLevel4
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-06 01:30:56.730 -05:00 [INF] Finished (3832 items, 644 mobiles, 0 customs) (0.22 seconds)
+2026-02-06 01:30:56.832 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map0.mul
+2026-02-06 01:30:56.832 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx0.mul
+2026-02-06 01:30:56.832 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics0.mul
+2026-02-06 01:30:57.193 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map1.mul
+2026-02-06 01:30:57.193 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx1.mul
+2026-02-06 01:30:57.193 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics1.mul
+2026-02-06 01:30:57.223 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map2.mul
+2026-02-06 01:30:57.223 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx2.mul
+2026-02-06 01:30:57.223 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics2.mul
+2026-02-06 01:30:57.225 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map3.mul
+2026-02-06 01:30:57.226 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx3.mul
+2026-02-06 01:30:57.226 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics3.mul
+2026-02-06 01:30:57.227 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map4.mul
+2026-02-06 01:30:57.227 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx4.mul
+2026-02-06 01:30:57.227 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics4.mul
+2026-02-06 01:30:57.228 -05:00 [INF] done
+2026-02-06 01:30:58.454 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\tiledata.mul
+2026-02-06 01:30:58.772 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\multi.idx
+2026-02-06 01:30:58.773 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\multi.mul
+2026-02-06 01:30:58.773 -05:00 [INF] Ultima Online directory:
+2026-02-06 01:30:58.791 -05:00 [INF] Loading Jailings
+2026-02-06 01:30:58.793 -05:00 [INF] 0 Jailings Loaded:0
+2026-02-06 01:30:58.827 -05:00 [INF] done (146990 items, 39200 mobiles) (1.59 seconds)
+2026-02-06 01:30:58.877 -05:00 [INF] [Announcement] Deluxe: Britannia is available again
+2026-02-06 01:30:59.000 -05:00 [INF] 
+UO Architect Server for RunUO 2.0  is listening on port 2594
+2026-02-06 01:30:59.101 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\client.exe
+2026-02-06 01:30:59.103 -05:00 [INF] Restricting client version to 7.0.20.0. Action to be taken: Ignore
+2026-02-06 01:30:59.121 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\cliloc.enu
+2026-02-06 01:30:59.370 -05:00 [INF] Reports: Stats: Loading...
+2026-02-06 01:30:59.409 -05:00 [INF] done
+2026-02-06 01:30:59.410 -05:00 [INF] Reports: Staff: Loading...
+2026-02-06 01:30:59.410 -05:00 [INF] done
+2026-02-06 01:30:59.458 -05:00 [INF] Listening: 169.254.212.87:2593
+2026-02-06 01:30:59.458 -05:00 [INF] Listening: 169.254.225.152:2593
+2026-02-06 01:30:59.458 -05:00 [INF] Listening: 192.168.1.243:2593
+2026-02-06 01:30:59.458 -05:00 [INF] Listening: 169.254.86.184:2593
+2026-02-06 01:30:59.458 -05:00 [INF] Listening: 127.0.0.1:2593
+2026-02-06 01:30:59.459 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map5.mul
+2026-02-06 01:30:59.459 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx5.mul
+2026-02-06 01:30:59.459 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics5.mul
+2026-02-06 01:30:59.460 -05:00 [INF] CC initialized...
+2026-02-06 01:30:59.464 -05:00 [INF] HTTP Server started on http://localhost:2595/
+2026-02-06 01:30:59.477 -05:00 [INF] Caching 0 Player Vendors
+2026-02-06 01:30:59.494 -05:00 [WRN] Warning: Data/Binary/Bounds.bin does not exist
+2026-02-06 01:30:59.528 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:30:59.528 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:30:59.836 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:31:03.747 -05:00 [INF] Client: 127.0.0.1: Connected. [1 Online]
+2026-02-06 01:31:03.753 -05:00 [INF] Login: 127.0.0.1: Valid credentials for 'gavin'
+2026-02-06 01:31:03.756 -05:00 [INF] Deluxe:127.0.0.1:2593
+2026-02-06 01:31:04.027 -05:00 [INF] Client: 127.0.0.1: Connected. [2 Online]
+2026-02-06 01:31:04.030 -05:00 [INF] Login: 127.0.0.1: Account 'gavin' at character list
+2026-02-06 01:31:04.033 -05:00 [INF] Disconnected. [1 Online] [Gavin]
+2026-02-06 01:31:05.295 -05:00 [INF] The Jail timer load process has finished
+2026-02-06 01:32:02.482 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:32:02.482 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:32:02.641 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:33:04.032 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:33:04.032 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:33:04.203 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:34:06.745 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:34:06.745 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:34:06.883 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:35:12.402 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:35:12.402 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:35:12.573 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:36:17.733 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:36:17.733 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:36:17.859 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:37:21.808 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:37:21.808 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:37:22.211 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:38:25.483 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:38:25.483 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:38:25.644 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:39:29.677 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:39:29.677 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:39:29.862 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:40:33.606 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:40:33.606 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:40:33.774 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:41:37.939 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:41:37.939 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:41:38.071 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:42:38.041 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:42:38.041 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:42:38.181 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:43:42.490 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:43:42.490 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:43:42.640 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:44:45.891 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:44:45.891 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:44:46.013 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:45:49.548 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:45:49.548 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:45:49.706 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:46:54.199 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:46:54.200 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:46:54.368 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:47:58.883 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:47:58.883 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:47:59.073 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:49:02.933 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:49:02.933 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:49:03.088 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:50:06.454 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:50:06.454 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:50:06.634 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:51:11.139 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:51:11.139 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:51:11.281 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:52:15.303 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:52:15.303 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:52:15.480 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:53:19.893 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:53:19.893 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:53:20.025 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:54:24.888 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:54:24.888 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:54:25.054 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:55:30.105 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:55:30.105 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:55:30.240 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:56:34.006 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:56:34.006 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:56:34.164 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:57:38.621 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:57:38.621 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:57:38.759 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:58:39.638 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:58:39.638 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:58:39.802 -05:00 [WRN] Discord exceptin:
+2026-02-06 01:59:44.605 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 01:59:44.605 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 01:59:44.806 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:00:01.298 -05:00 [INF] Reports: Stats: Save started
+2026-02-06 02:00:01.310 -05:00 [INF] Reports: Stats: Save complete
+2026-02-06 02:00:01.313 -05:00 [INF] Reports: Staff: Save started
+2026-02-06 02:00:01.313 -05:00 [INF] Reports: Staff: Save complete
+2026-02-06 02:00:01.320 -05:00 [INF] Reports: Stats: Render started
+2026-02-06 02:00:01.598 -05:00 [INF] Reports: Stats: Render complete
+2026-02-06 02:00:01.603 -05:00 [INF] Reports: Staff: Render started
+2026-02-06 02:00:01.816 -05:00 [INF] Reports: Staff: Render complete
+2026-02-06 02:00:47.941 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:00:47.941 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:00:48.097 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:01:48.000 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:01:48.000 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:01:48.047 -05:00 [INF] Core: Using dual save strategy
+2026-02-06 02:01:48.133 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:01:48.143 -05:00 [INF] Closing Save Files. 
+2026-02-06 02:01:48.147 -05:00 [INF] Saving Jailings
+2026-02-06 02:01:48.150 -05:00 [INF] Jailings Saved
+2026-02-06 02:01:48.170 -05:00 [INF] Caching 0 Player Vendors
+2026-02-06 02:01:48.173 -05:00 [INF] [WorldChat] No any avatars in Britannia
+2026-02-06 02:01:48.173 -05:00 [INF] Save done in 0.13 seconds.
+2026-02-06 02:02:50.540 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:02:50.540 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:02:50.701 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:03:52.157 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:03:52.157 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:03:52.309 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:04:52.529 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:04:52.529 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:04:52.691 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:05:57.497 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:05:57.497 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:05:57.669 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:07:02.656 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:07:02.656 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:07:02.812 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:08:03.746 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:08:03.746 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:08:03.948 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:09:04.214 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:09:04.214 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:09:04.401 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:09:12.864 -05:00 [INF] Core: Using dual save strategy
+2026-02-06 02:09:12.913 -05:00 [INF] Closing Save Files. 
+2026-02-06 02:09:12.916 -05:00 [INF] Saving Jailings
+2026-02-06 02:09:12.919 -05:00 [INF] Jailings Saved
+2026-02-06 02:09:12.923 -05:00 [INF] Caching 0 Player Vendors
+2026-02-06 02:09:12.924 -05:00 [INF] [WorldChat] No any avatars in Britannia
+2026-02-06 02:09:12.924 -05:00 [INF] Save done in 0.06 seconds.
+2026-02-06 02:09:13.631 -05:00 [INF] Exiting...
+2026-02-06 02:09:13.633 -05:00 [INF] done
+2026-02-06 02:09:13.634 -05:00 [ERR] Error in HttpServer: Object reference not set to an instance of an object.
+2026-02-06 02:09:22.790 -05:00 [INF] RunUO - [www.runuo.com] Version 0.0, Build 0.0
+2026-02-06 02:09:22.817 -05:00 [INF] Core: Running on .NET Framework Version 4.0.30319
+2026-02-06 02:09:22.818 -05:00 [INF] Core: Optimizing for 12 64-bit processors
+2026-02-06 02:09:22.907 -05:00 [INF] Scripts: Verifying...
+2026-02-06 02:09:23.110 -05:00 [WRN] Server.Items.TreasureLevel1
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-06 02:09:23.111 -05:00 [WRN] Server.Items.TreasureLevel2
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-06 02:09:23.111 -05:00 [WRN] Server.Items.TreasureLevel3
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-06 02:09:23.111 -05:00 [WRN] Server.Items.TreasureLevel4
+       - No Serialize() method
+       - No Deserialize() method
+
+2026-02-06 02:09:23.118 -05:00 [INF] Finished (3832 items, 644 mobiles, 0 customs) (0.21 seconds)
+2026-02-06 02:09:23.216 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map0.mul
+2026-02-06 02:09:23.217 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx0.mul
+2026-02-06 02:09:23.217 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics0.mul
+2026-02-06 02:09:23.576 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map1.mul
+2026-02-06 02:09:23.576 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx1.mul
+2026-02-06 02:09:23.577 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics1.mul
+2026-02-06 02:09:23.611 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map2.mul
+2026-02-06 02:09:23.611 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx2.mul
+2026-02-06 02:09:23.611 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics2.mul
+2026-02-06 02:09:23.613 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map3.mul
+2026-02-06 02:09:23.613 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx3.mul
+2026-02-06 02:09:23.613 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics3.mul
+2026-02-06 02:09:23.615 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map4.mul
+2026-02-06 02:09:23.615 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx4.mul
+2026-02-06 02:09:23.615 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics4.mul
+2026-02-06 02:09:23.616 -05:00 [INF] done
+2026-02-06 02:09:24.613 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\tiledata.mul
+2026-02-06 02:09:24.923 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\multi.idx
+2026-02-06 02:09:24.923 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\multi.mul
+2026-02-06 02:09:24.923 -05:00 [INF] Ultima Online directory:
+2026-02-06 02:09:24.940 -05:00 [INF] Loading Jailings
+2026-02-06 02:09:24.941 -05:00 [INF] 0 Jailings Loaded:0
+2026-02-06 02:09:24.973 -05:00 [INF] done (146998 items, 39203 mobiles) (1.35 seconds)
+2026-02-06 02:09:25.001 -05:00 [INF] [Announcement] Deluxe: Britannia is available again
+2026-02-06 02:09:25.074 -05:00 [INF] 
+UO Architect Server for RunUO 2.0  is listening on port 2594
+2026-02-06 02:09:25.173 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\client.exe
+2026-02-06 02:09:25.174 -05:00 [INF] Restricting client version to 7.0.20.0. Action to be taken: Ignore
+2026-02-06 02:09:25.191 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\cliloc.enu
+2026-02-06 02:09:25.353 -05:00 [INF] Reports: Stats: Loading...
+2026-02-06 02:09:25.389 -05:00 [INF] done
+2026-02-06 02:09:25.390 -05:00 [INF] Reports: Staff: Loading...
+2026-02-06 02:09:25.390 -05:00 [INF] done
+2026-02-06 02:09:25.435 -05:00 [INF] Listening: 169.254.212.87:2593
+2026-02-06 02:09:25.435 -05:00 [INF] Listening: 169.254.225.152:2593
+2026-02-06 02:09:25.435 -05:00 [INF] Listening: 192.168.1.243:2593
+2026-02-06 02:09:25.435 -05:00 [INF] Listening: 169.254.86.184:2593
+2026-02-06 02:09:25.435 -05:00 [INF] Listening: 127.0.0.1:2593
+2026-02-06 02:09:25.435 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\map5.mul
+2026-02-06 02:09:25.435 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\staidx5.mul
+2026-02-06 02:09:25.435 -05:00 [INF] Ultima Online directory:C:\Users\gavin\Desktop\7.0.20.0\statics5.mul
+2026-02-06 02:09:25.436 -05:00 [INF] CC initialized...
+2026-02-06 02:09:25.440 -05:00 [INF] HTTP Server started on http://localhost:2595/
+2026-02-06 02:09:25.451 -05:00 [INF] Caching 0 Player Vendors
+2026-02-06 02:09:25.469 -05:00 [WRN] Warning: Data/Binary/Bounds.bin does not exist
+2026-02-06 02:09:25.504 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:09:25.504 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:09:25.806 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:09:40.919 -05:00 [INF] Client: 127.0.0.1: Connected. [1 Online]
+2026-02-06 02:09:40.924 -05:00 [INF] Login: 127.0.0.1: Valid credentials for 'gavin'
+2026-02-06 02:09:40.928 -05:00 [INF] Deluxe:127.0.0.1:2593
+2026-02-06 02:09:41.254 -05:00 [INF] Client: 127.0.0.1: Connected. [2 Online]
+2026-02-06 02:09:41.257 -05:00 [INF] Login: 127.0.0.1: Account 'gavin' at character list
+2026-02-06 02:09:41.259 -05:00 [INF] Disconnected. [1 Online] [Gavin]
+2026-02-06 02:09:42.548 -05:00 [INF] The Jail timer load process has finished
+2026-02-06 02:10:28.802 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:10:28.802 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:10:28.937 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:11:32.337 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:11:32.337 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:11:32.493 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:12:36.613 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:12:36.613 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:12:36.734 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:13:36.717 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:13:36.717 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:13:36.897 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:14:40.637 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:14:40.637 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:14:40.770 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:15:44.538 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:15:44.538 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:15:44.727 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:16:49.439 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:16:49.439 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:16:49.592 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:17:54.562 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:17:54.562 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:17:54.714 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:18:54.656 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:18:54.656 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:18:54.778 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:19:59.252 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:19:59.253 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:19:59.432 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:21:04.210 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:21:04.210 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:21:04.386 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:22:04.401 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:22:04.401 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:22:12.461 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:23:09.174 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:23:09.174 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:23:09.361 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:24:09.703 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:24:09.703 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:24:09.872 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:25:13.814 -05:00 [WRN] Config: Warning, using default value for Discord.Token
+2026-02-06 02:25:13.814 -05:00 [WRN] Config: Warning, using default value for Discord.MsgLength
+2026-02-06 02:25:14.027 -05:00 [WRN] Discord exceptin:
+2026-02-06 02:25:22.801 -05:00 [INF] Disconnected. [0 Online] [Gavin]
+2026-02-06 02:25:24.642 -05:00 [INF] Exiting...
+2026-02-06 02:25:24.643 -05:00 [INF] done

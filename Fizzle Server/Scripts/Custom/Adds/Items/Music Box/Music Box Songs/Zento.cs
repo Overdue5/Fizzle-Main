@@ -1,0 +1,32 @@
+namespace Server.Items.MusicBox
+{
+    public class ZentoSong : MusicBoxTrack
+    {
+        [Constructable]
+        public ZentoSong()
+            : base(1075178)
+        {
+            Song = MusicName.Zento;
+            //Name = "ZentoSong";
+        }
+
+        public ZentoSong(Serial s)
+            : base(s)
+        {
+        }
+
+        public override void Serialize(GenericWriter writer)
+        {
+            base.Serialize(writer);
+            writer.Write((int)0); // version
+        }
+
+        public override void Deserialize(GenericReader reader)
+        {
+            base.Deserialize(reader);
+            int version = reader.ReadInt();
+        }
+    }
+}
+
+
